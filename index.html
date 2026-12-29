@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ShivShakt iMobiles Repairing Centre</title>
+<meta name="claude:search" content="A tap and scan link page for a mobile phone shop. Customers can leave a Google review, get directions, message on WhatsApp or call.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef2ff;--fg:#141b3c;--card:#fff;--line:#c9d2f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10152e;--fg:#eef2ff;--card:#1b2247;--line:#343f77}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10152e;--fg:#eef2ff;--card:#1b2247;--line:#343f77}
+*{box-sizing:inherit;margin:0}
+body{background:var(--bg);color:var(--fg);font:17px/1.4 system-ui,sans-serif;padding:32px 20px}
+main{max-width:420px;margin:auto;display:grid;gap:12px}
+h1{font-size:2rem;line-height:1.1}
+p{margin-bottom:12px}
+a{display:block;padding:18px 20px;border-radius:14px;background:var(--card);border:2px solid var(--line);color:inherit;text-decoration:none;font-weight:700}
+a small{display:block;font-weight:400}
+a.main{background:#2f49d1;border-color:#2f49d1;color:#fff}
+a:focus-visible{outline:3px solid #f5a524;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="name"></h1><p>Mobiles, accessories and repairs</p></header>
+<a class="main" id="review" target="_blank" rel="noopener">⭐ Rate us on Google<small>Tell others about your visit</small></a>
+<a id="map" target="_blank" rel="noopener">📍 Find our shop<small>Open in Google Maps</small></a>
+<a id="wa" target="_blank" rel="noopener">💬 Chat on WhatsApp<small>Ask about price and stock</small></a>
+<a id="call">📞 Call us</a>
+</main>
+<script>
+// Change these four lines for each shop
+const shop = {
+  name: "ShivShakt iMobiles Repairing Centre",
+  phone: "919321012212", // 91 + 10 digit number
+  review: "https://maps.app.goo.gl/QWbeFLGJjf8biuR66?g_st=ac",
+  map: "https://maps.app.goo.gl/7KaHuaXNM5FvKMSk7?g_st=aw"
+};
+const $ = id => document.getElementById(id);
+$("name").textContent = shop.name;
+$("review").href = shop.review;
+$("map").href = shop.map;
+$("wa").href = "https://wa.me/" + shop.phone;
+$("call").href = "tel:+" + shop.phone;
+</script>
+</body>
+</html>
